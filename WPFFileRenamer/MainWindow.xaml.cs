@@ -11,6 +11,7 @@ namespace WPFFileRenamer
             InitializeComponent();
             this.mainViewModel = new MainViewModel();
             this.DataContext = mainViewModel;
+
         }
     }
 }
